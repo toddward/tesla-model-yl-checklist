@@ -309,8 +309,9 @@ owner's tint shop found the glass pressed into the paint five days after deliver
 screen match. One owner's tire read 2 psi low at pickup and kept dropping ([1](https://www.reddit.com/r/TeslaModelY/comments/1y54dvm/)).
 Another's started losing air days after delivery, with no puncture they could find, and Tesla quoted $429 for a new tire
 because tires aren't covered by the warranty ([2](https://www.reddit.com/r/ModelY/comments/1y5ka6h/))
-- [ ] Read the outer sidewall of each tire. If the tire is marked OUTSIDE and INSIDE, OUTSIDE must face out: Tesla's manual
-says some Model Y tires are asymmetric and that road holding is seriously impaired if they're mounted the wrong way round
+- [ ] Ensure each tire is installed with its outside facing out. Read the outer sidewall: if the tire is marked OUTSIDE and
+INSIDE, OUTSIDE must face out. Tesla's manual says some Model Y tires are asymmetric and that road holding is seriously
+impaired if they're mounted the wrong way round
 ([manual](https://www.tesla.com/ownersmanual/modely/en_us/GUID-94F63B13-EA2C-45D9-83AB-5DCA6295D587.html)). One Model Y L
 arrived with the driver's rear tire mounted inside out, and staff spent five minutes looking for the problem until the owner
 pointed to it. A commenter said their girlfriend's car came with a tire mounted the same way
