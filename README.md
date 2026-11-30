@@ -73,7 +73,9 @@ order date. Some advisors promise to honor the original rate, so get that in wri
 ([1](https://www.reddit.com/r/ModelY/comments/1x4dtq9/), [2](https://www.reddit.com/r/ModelYL/comments/1x5yruf/),
 [3](https://www.reddit.com/r/ModelY/comments/1xmzv1y/)). Others were told the rate locks only when you apply. Of two
 friends who ordered on the same day, the one who had applied kept 0.99% after switching to an inventory car, while the one who
-hadn't got the later 1.49% ([4](https://www.reddit.com/r/ModelY/comments/1y4vgh2/)).
+hadn't got the later 1.49% ([4](https://www.reddit.com/r/ModelY/comments/1y4vgh2/)). Leases are no different: after three months of
+delays, one buyer's lease rate went from 2.6% to 7.4%, and Tesla wouldn't honor the original offer
+([5](https://www.reddit.com/r/TeslaLounge/comments/1y83zvc/)).
 
 If the new offer comes back higher, message your advisor in the app and ask them to check other lenders. Several owners got
 their original promotional rate back within minutes to hours, one by moving from Santander to Wells Fargo
@@ -123,9 +125,15 @@ Check your email too. One buyer found a two-day-old email saying they had cancel
 before pickup; commenters said to call the delivery center itself, not the general line
 ([10](https://www.reddit.com/r/TeslaLounge/comments/1xxfax1/)). Don't count on "In Transit" either: one owner's car showed it
 from November 11, and the day before the November 24 appointment Tesla moved pickup to November 28
-([11](https://www.reddit.com/r/ModelY/comments/1y42afa/)). The pickup location can change too. A Model Y buyer in Germany
+([11](https://www.reddit.com/r/ModelY/comments/1y42afa/)). Another buyer's car had been in transit from Fremont to New York
+since November 10 when Tesla cancelled the appointment three days before pickup; a buyer in Connecticut was told of "logistics
+delays in the final mile" ([12](https://www.reddit.com/r/TeslaModelY/comments/1y7sl91/)). If your VIN disappears from the app
+days before pickup, the car may have been damaged on the way. One buyer's VIN vanished three days before the appointment, and
+Tesla then called to say the front fascia was damaged and would be replaced, delaying pickup about a week; a manager said
+the VIN is unassigned whenever a car goes in for repair ([13](https://www.reddit.com/r/ModelY/comments/1y7zz14/)). The pickup
+location can change too. A Model Y buyer in Germany
 whose car slipped from November 19 to around Christmas was moved from a delivery center 30 minutes away by car to one on the
-other side of Berlin, nearly three hours away by public transport ([12](https://www.reddit.com/r/TeslaModelY/comments/1y5i48h/)).
+other side of Berlin, nearly three hours away by public transport ([14](https://www.reddit.com/r/TeslaModelY/comments/1y5i48h/)).
 
 If you're traveling to the pickup, confirm the appointment that morning before you leave. One owner's appointment was moved
 2.5 hours before it because the transporter was late. Another had already picked up a one-way rental when the delivery truck
@@ -156,6 +164,10 @@ they'd switch only for red paint was offered a car with a white interior, turned
 order anyway; support said refusing it could mean waiting another one to two months
 ([7](https://www.reddit.com/r/ModelY/comments/1y17xaa/)). One Model Y owner went to a Tesla store, where staff found an
 unlisted car still in production; taking it meant switching from Ultra Red to Quicksilver ([8](https://www.reddit.com/r/ModelY/comments/1xb2wix/)).
+Advisors can also see cars in transit that never appear in the online inventory. One Model Y L buyer who never saw a Y L listed
+got links to several from their advisor ([9](https://www.reddit.com/r/ModelYL/comments/1y9dpui/)), and another's advisor moved
+pickup to a different delivery center where a car had arrived, bringing it forward from late December to December 2; a
+commenter's advisor said they couldn't do that ([10](https://www.reddit.com/r/ModelYL/comments/1y849i9/)).
 
 Moving a VIN between orders can go wrong. One advisor cancelled the new inventory order first, and the car went to another
 buyer within the same minute ([1](https://www.reddit.com/r/ModelY/comments/1xvghia/)). Cancelling your original order instead
@@ -165,20 +177,22 @@ Switching to a different trim can lose the promotional rate too ([3](https://www
 If you end up with two orders, cancel the one you won't use before you pay the down payment on the other, or the refund comes
 as a check weeks later ([3](https://www.reddit.com/r/ModelY/comments/1y0ktnd/)). Tesla credits a second $250 order fee only once, and some owners
 didn't get the second one back ([1](https://www.reddit.com/r/ModelY/comments/1xvghia/), [4](https://www.reddit.com/r/ModelY/comments/1y0schr/)).
+One buyer who was told they'd lose it had Tesla cancel the other order and open a case, and the $250 came back as a goodwill
+credit on the inventory car ([5](https://www.reddit.com/r/ModelY/comments/1y7zkec/)).
 If sales or delivery staff say the VIN can't be moved to your original order, ask for the finance team. One buyer got that
 answer from two employees before someone in finance moved the VIN, kept their promotional rate, and had the second $250
-credited within an hour ([5](https://www.reddit.com/r/ModelY/comments/1y4vgh2/)). Others had no such luck: one was told neither the
+credited within an hour ([6](https://www.reddit.com/r/ModelY/comments/1y4vgh2/)). Others had no such luck: one was told neither the
 deposit nor the finance terms could carry over, and another lost the three months of FSD a referral had promised them at
 their test drive because the program had changed by the time they switched
-([6](https://www.reddit.com/r/ModelY/comments/1y5w3jw/), [7](https://www.reddit.com/r/TeslaModelY/comments/1y1yycj/)).
+([7](https://www.reddit.com/r/ModelY/comments/1y5w3jw/), [8](https://www.reddit.com/r/TeslaModelY/comments/1y1yycj/)).
 After you pay for an "available today" car, the app can keep showing your old estimate, or a later one, for a day or so. One
 Model Y L buyer called, had the VIN assigned on the spot, and picked up five days later, but another was later told there was
-no inventory for their order ([8](https://www.reddit.com/r/ModelYL/comments/1xx907j/), [9](https://www.reddit.com/r/ModelYL/comments/1y0udt3/),
-[10](https://www.reddit.com/r/TeslaModelY/comments/1xx9q8u/)). Listings can sell within minutes, and a car assigned to a
+no inventory for their order ([9](https://www.reddit.com/r/ModelYL/comments/1xx907j/), [10](https://www.reddit.com/r/ModelYL/comments/1y0udt3/),
+[11](https://www.reddit.com/r/TeslaModelY/comments/1xx9q8u/)). Listings can sell within minutes, and a car assigned to a
 distant delivery center may cost a transport fee: one buyer paid $1,000 to ship a car from 854 miles away
-([11](https://www.reddit.com/r/TeslaModelY/comments/1xzzbcp/)). Get the fee in writing. Another buyer's advisor quoted $500,
+([12](https://www.reddit.com/r/TeslaModelY/comments/1xzzbcp/)). Get the fee in writing. Another buyer's advisor quoted $500,
 raised it to $1,000 for a trip just over 500 miles, and assigned the car anyway; with three staff giving three different last
-pickup days, they paid the $1,000 rather than lose the car ([12](https://www.reddit.com/r/ModelY/comments/1y1cxr9/)).
+pickup days, they paid the $1,000 rather than lose the car ([13](https://www.reddit.com/r/ModelY/comments/1y1cxr9/)).
 
 If you're trading in a car, take your license plates, toll tag, garage door opener, and personal items out of it before you hand
 it over. Owners at factory pickup had their trade-ins taken away with the plates still on; Tesla offered to dispose of them, but
@@ -218,7 +232,9 @@ It was also missing the Mobile Connector, the second key, the glovebox USB drive
 ([1](https://www.reddit.com/r/TeslaLounge/comments/1xj03rr/)). Ask what was repaired, too. Tesla wouldn't tell one buyer what
 had been fixed on a discounted, previously damaged car and had them sign a form at pickup, and another's demo had a repainted
 door that the listing didn't mention ([2](https://www.reddit.com/r/TeslaModelY/comments/1xyzyad/)). Inventory listings can show
-disclosed damage and pending repairs, so read yours closely ([3](https://www.reddit.com/r/ModelY/comments/1xz00ml/))
+disclosed damage and pending repairs, so read yours closely ([3](https://www.reddit.com/r/ModelY/comments/1xz00ml/)).
+Showroom and test-drive cars go on sale near the end of a quarter, often without showing up on the website, so ask your
+advisor. One buyer was offered a demo with 1,400 miles for $500 off ([4](https://www.reddit.com/r/ModelYL/comments/1y7w1uq/))
 
 #### Front
 
@@ -240,10 +256,11 @@ should be approximately equal). An improperly installed windshield causes signif
 - [ ] Check for uneven/wide panel gaps and that panels are flush to car, including around the doors, trunk arms, and roof
 - [ ] Press on the small triangular trim piece where each front door window meets the A pillar, next to the mirror. It
 shouldn't give. Both were loose on one new Model Y L, and owners say a loose one whistles from the A pillar at highway speeds
-([1](https://www.reddit.com/r/ModelYL/comments/1y3zh7u/))
+([1](https://www.reddit.com/r/ModelYL/comments/1y3zh7u/)). Another Model Y L owner traced their whistle to the passenger-side
+triangle, and service fixed it ([2](https://www.reddit.com/r/ModelYL/comments/1y6dj3y/))
 > * __Fix:__ book service rather than pressing it back yourself. Service tightened and glued one owner's back down
 > ([1](https://www.reddit.com/r/ModelYL/comments/1y3zh7u/)), and another owner couldn't get theirs to clip back in
-> ([2](https://www.reddit.com/r/TeslaSupport/comments/1y4dmjp/)). Painter's tape quiets the whistle until your appointment
+> ([3](https://www.reddit.com/r/TeslaSupport/comments/1y4dmjp/)). Painter's tape quiets the whistle until your appointment
 - [ ] Inspect the paint on the outside, ensure panel corners do not have chips. Look for dust or specks trapped under the clear
 coat, especially on the fenders ([1](https://www.reddit.com/r/ModelYL/comments/1wuafit/), [2](https://www.reddit.com/r/ModelYL/comments/1wvjv6o/),
 [3](https://www.reddit.com/r/TeslaModelY/comments/1xuhmbx/), [4](https://www.reddit.com/r/ModelY/comments/1xqf6dn/))
@@ -292,11 +309,25 @@ owner's tint shop found the glass pressed into the paint five days after deliver
 screen match. One owner's tire read 2 psi low at pickup and kept dropping ([1](https://www.reddit.com/r/TeslaModelY/comments/1y54dvm/)).
 Another's started losing air days after delivery, with no puncture they could find, and Tesla quoted $429 for a new tire
 because tires aren't covered by the warranty ([2](https://www.reddit.com/r/ModelY/comments/1y5ka6h/))
-- [ ] Check that each tire is mounted with the sidewall marked OUTSIDE facing out, and that the wider tires are on the rear
-(the Model Y L's tires are staggered). One Model Y L arrived with the driver's rear tire mounted inside out, and staff didn't
-see it until the owner pointed to it; a commenter's Model Y Performance came with the front and rear tires swapped
+- [ ] Read the outer sidewall of each tire. If the tire is marked OUTSIDE and INSIDE, OUTSIDE must face out: Tesla's manual
+says some Model Y tires are asymmetric and that road holding is seriously impaired if they're mounted the wrong way round
+([manual](https://www.tesla.com/ownersmanual/modely/en_us/GUID-94F63B13-EA2C-45D9-83AB-5DCA6295D587.html)). One Model Y L
+arrived with the driver's rear tire mounted inside out, and staff spent five minutes looking for the problem until the owner
+pointed to it. A commenter said their girlfriend's car came with a tire mounted the same way
 ([1](https://www.reddit.com/r/ModelYL/comments/1xxriam/))
-- [ ] Confirm all 4 hubcaps are present and properly attached
+> * __Fix:__ have it remounted before you accept the car. The tire has to come off the wheel to be flipped, then rebalanced.
+> Check Tesla-installed winter tires too; they're often directional, with an arrow showing which way the tire turns going
+> forward. All four of one owner's winter tires from Tesla were mounted on the wrong sides
+> ([1](https://www.reddit.com/r/ModelYL/comments/1xxriam/))
+- [ ] Check the size printed on each tire's sidewall. The Model Y L's tires are staggered on both the 19" and 20" wheels: the
+fronts should read 255 and the rears 275. The Model Y Performance is staggered the same way; other Model Ys use one size all
+round ([manual](https://www.tesla.com/ownersmanual/modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html)). A
+commenter's friend took delivery of a Model Y Performance with the front and rear tires swapped, and another Performance owner
+found a front tire on one rear corner only when they changed to winter tires
+([1](https://www.reddit.com/r/ModelYL/comments/1xxriam/))
+> * __Fix:__ swapped tires just need the wheels moved front to back; a wrong-size tire has to be replaced
+- [ ] Confirm all 4 hubcaps are present and properly attached. One Model Y L was delivered without them; the owner waited more
+than three weeks for replacements, and Tesla first ordered the wrong ones ([1](https://www.reddit.com/r/ModelYL/comments/1xxriam/))
 - [ ] Inspect all wheel wells. Each wheel well is fitted with noise dampener covers that are attached to the body with a combination of plastic
 pins (pushed in all the way) and metal threaded pins (sticking out) with plastic nuts. Confirm that all plastic pins are present
 (there are no empty holes) and all metal pins (2 in each front wheel well, 4 in each rear wheel well) are present and properly attached.
@@ -346,12 +377,13 @@ One owner's reservoir leaked a gallon of fluid onto the ground after a refill, a
 
 - [ ] Close each door with normal force and confirm it fully latches, with no door-open alert on the screen. The doors aren't
 soft-close like on the Model S and X, so they need a firm push, but they shouldn't need a slam. Rear doors are the most common
-offender ([1](https://www.reddit.com/r/ModelYL/comments/1wsntcg/), [2](https://www.reddit.com/r/ModelYL/comments/1wqczxj/)).
+offender ([1](https://www.reddit.com/r/ModelYL/comments/1wsntcg/), [2](https://www.reddit.com/r/ModelYL/comments/1wqczxj/),
+[3](https://www.reddit.com/r/ModelYL/comments/1y7tp17/)).
 > * __Fix:__ striker adjustment; some service centers did it on site in about 10 minutes, otherwise mobile service. Afterward,
 > watch for false door-open alerts. A few days after one Model Y L owner's rear door was adjusted, the screen showed both
 > right-side doors and the liftgate open while they were shut, and an electrical fault followed; service traced it to a
-> shorted wiring harness near that door ([3](https://www.reddit.com/r/ModelYL/comments/1xk1aen/),
-> [4](https://www.reddit.com/r/ModelYL/comments/1xqmtsu/))
+> shorted wiring harness near that door ([4](https://www.reddit.com/r/ModelYL/comments/1xk1aen/),
+> [5](https://www.reddit.com/r/ModelYL/comments/1xqmtsu/))
 - [ ] Verify that the rubber seal is properly attached to the bottom of all 4 doors.
 > * __Photo:__ [rubber seal loose on driver door bottom](https://imgur.com/AodUDfg)
 > * __Fix:__ service center, replace rubber seal (Tesla calls it a "secondary seal")
@@ -413,7 +445,9 @@ Model Y Performance, and on another Performance at the same service center ([1](
 - [ ] Look for scratches on door sills
 - [ ] Check seats for scuffs, damage, bad seams, and wrinkles. A service center tried to steam the wrinkles out of one
 owner's month-old driver's seat and left a bigger crease ([1](https://www.reddit.com/r/ModelY/comments/1xkoy1m/)). One new Model
-Y L's Zen Gray front seats had deep creases in both backrests at pickup ([2](https://www.reddit.com/r/ModelYL/comments/1y3zh7u/))
+Y L's Zen Gray front seats had deep creases in both backrests at pickup ([2](https://www.reddit.com/r/ModelYL/comments/1y3zh7u/)),
+and a Model Y Premium's perforated driver's seat cushion had creased within a month
+([3](https://www.reddit.com/r/ModelY/comments/1y9cqeg/))
 - [ ] Verify all front seat adjustments, including lumbar support, and lean side to side to confirm the seat doesn't shift
 on its frame. One Model Y owner's driver seat did, and it got worse until service flagged it as a safety issue
 ([1](https://www.reddit.com/r/ModelY/comments/1x43u6e/)). Another Model Y Performance's driver seat kept clicking and
@@ -519,13 +553,15 @@ to small steering inputs ([1](https://www.reddit.com/r/ModelYL/comments/1wsntcg/
 - [ ] Get on the highway early. Feel for vibration in the steering wheel, especially above 70 mph, and listen for wind
 whistle around the doors and mirrors ([1](https://www.reddit.com/r/ModelYL/comments/1wos8lz/), [2](https://www.reddit.com/r/ModelYL/comments/1wuafit/),
 [3](https://www.reddit.com/r/TeslaModelY/comments/1x7w60i/))
-> * __Fix:__ one owner traced a passenger-door whistle to the triangle trim next to the mirror; open a service request
+> * __Fix:__ one owner traced a passenger-door whistle to the triangle trim next to the mirror; open a service request. To
+> find a whistle, have a passenger press a finger on the rubber seal around the mirror housing at speed. If the whistle stops,
+> that's the leak; Tesla replaced one owner's mirror assembly for it ([4](https://www.reddit.com/r/ModelYL/comments/1y6dj3y/))
 > * __Fix:__ if a wheel balance doesn't stop a vibration, ask for a road-force balance and a check of the foam liner inside
 > each tire, which can come loose. A new Model Y Performance still shook after two service visits. Commenters traced the same
 > symptom to loose foam, bent wheels, or alignment, and several had tires replaced under warranty ([3](https://www.reddit.com/r/TeslaModelY/comments/1x7w60i/)).
 > All of that can check out and leave the shake: Tesla twice called one 2026 Model Y's vibration and lane wander within spec
 > after the tires, foam, and alignment passed, and commenters with the same symptom since pickup had no fix either
-> ([4](https://www.reddit.com/r/TeslaLounge/comments/1xvlgx7/))
+> ([5](https://www.reddit.com/r/TeslaLounge/comments/1xvlgx7/))
 - [ ] Listen for rattles, squeaks, and creaks, especially from the dash, the door panels, the rear seats, and the front
 suspension over bumps ([1](https://www.reddit.com/r/ModelYL/comments/1x5gtbu/), [2](https://www.reddit.com/r/ModelY/comments/1x43u6e/),
 [3](https://www.reddit.com/r/ModelY/comments/1xaurp7/), [4](https://www.reddit.com/r/ModelYL/comments/1x7pmnx/)). Before you
@@ -624,7 +660,10 @@ Should anything escape factory quality control, service center quality control, 
  for details. Following that, you should be assigned a new VIN. One owner refused a car with a smashed roof and
  got a better one on the second try; another was told they had to accept a car with paint damage, dents, a dented rim, and
  misaligned doors, then spent two weeks in the shop and later learned that wasn't true in California
- ([1](https://www.reddit.com/r/TeslaModelY/comments/1wsna4u/)).
+ ([1](https://www.reddit.com/r/TeslaModelY/comments/1wsna4u/)). Expect to wait for the new VIN, though. A buyer who refused a 2027
+ Model Y with a long scratch on a door, panel gaps, and dust in the paint was told another car would likely come in March,
+ about three months later, and that the refused car wouldn't come back to them
+ ([2](https://www.reddit.com/r/TeslaLounge/comments/1y8pdow/)).
 
 - Once you accept the car, expect a **repair, not a replacement**. An owner whose window shattered the day after pickup (a
 failed window motor) asked about exchanging the car and got a free repair instead. Keep a record of all communication with
@@ -666,6 +705,9 @@ stats started counting the morning after a reboot, and another's after a softwar
 ([5](https://www.reddit.com/r/TeslaModelY/comments/1xsly7q/)). If one reboot doesn't do it, turn FSD off, reboot, drive a mile or
 so yourself, reboot again, and turn FSD back on. Two Model Y L owners got their FSD mileage and streak counting that way
 ([6](https://www.reddit.com/r/ModelYL/comments/1xqmtsu/), [7](https://www.reddit.com/r/TeslaModelY/comments/1xjwoov/)).
+Fix it early: the FSD miles you drive before it starts counting don't carry over. Late-November Model Y L deliveries still had
+it, and for one owner none of the tricks worked, but the first software update did
+([8](https://www.reddit.com/r/ModelYL/comments/1y6tovo/)).
 * __Software at pickup__ A new car usually comes with whatever software it was built with, not the version you had on your
 test drive. Owners picking up in late November got anything from FSD v14.2.2, from February, to v14.3.13, and none had the v15
 that had just started rolling out. Commenters said the first update can take anywhere from a week to six weeks. Some say
@@ -673,9 +715,11 @@ switching software updates to Advanced gets it sooner; others doubt it helps ([1
 * __Phantom wipes__ The car may wipe or spray the windshield when you turn on FSD, even when the glass is clean. Owners call it
 normal but maddening. One said it stopped after FSD v14.3.12 ([1](https://www.reddit.com/r/ModelYL/comments/1x6q3yv/),
 [2](https://www.reddit.com/r/ModelYL/comments/1x7pmnx/)), but owners still report it on later updates
-([3](https://www.reddit.com/r/TeslaModelY/comments/1xy4y2n/)). The washer fluid that comes in the car is thick and streaky, so
-some owners switch to their own once it runs low. Washer spray also lands on the driver's mirror and door; commenters call
-that normal, and one said it stained their paint ([4](https://www.reddit.com/r/TeslaModelY/comments/1y311h4/)).
+([3](https://www.reddit.com/r/TeslaModelY/comments/1xy4y2n/)). Turning the wipers off doesn't last either: a commenter says they
+go back to Auto whenever you engage cruise control ([4](https://www.reddit.com/r/TeslaLounge/comments/1y9e9wv/)). The washer
+fluid that comes in the car is thick and streaky, so some owners switch to their own once it runs low. Washer spray also lands
+on the driver's mirror and door; commenters call that normal, and one said it stained their paint
+([5](https://www.reddit.com/r/TeslaModelY/comments/1y311h4/)).
 * __Camera calibration__ FSD can be unavailable for a while after pickup while the cameras calibrate; one owner lost it for a
 few hours. That's normal. A camera-obstructed warning that won't clear after cleaning the lens is not (see the camera item
 under Controls and electronics) ([1](https://www.reddit.com/r/ModelYL/comments/1wvjv6o/)). Neither is FSD dropping out
@@ -698,16 +742,20 @@ you actually bought: one Model Y owner who thought they had windshield coverage 
 windshield cracked three weeks after delivery ([2](https://www.reddit.com/r/TeslaLounge/comments/1xlhm5h/)). Adding windshield
 coverage later takes an inspection, and one owner was turned down months after delivery over a chip that neither they nor the
 service advisor could find ([3](https://www.reddit.com/r/TeslaModelY/comments/1xpysu7/)). The tires are
-staggered (different sizes front and rear), and the rears need a specific load rating that some tire shops don't stock. One
+staggered (different sizes front and rear), and the rears need a specific load rating (108 XL on the 19" wheels, 106 XL on the
+20") that some tire shops don't stock
+([manual](https://www.tesla.com/ownersmanual/modely/en_us/GUID-FDDB10EF-FFA9-46EB-B8CC-03614AE92B6B.html)). One
 owner paid $530 at Tesla for a 19" rear tire after a flat in the first two weeks ([4](https://www.reddit.com/r/ModelYL/comments/1x4kg1t/)).
 * __FSD and curbs__ Several owners report FSD clipping curbs on tight right turns in their first days, and curb rash isn't
 covered. Be ready to take over on tight turns ([1](https://www.reddit.com/r/ModelYL/comments/1wv0lul/)). It isn't only the
 first days: one owner's FSD put a rear wheel into the curb on day 24, on a right turn it had made more than 15 times
 ([2](https://www.reddit.com/r/ModelYL/comments/1xdx5ie/), [3](https://www.reddit.com/r/ModelYL/comments/1xi20ja/)). Model Y L
 owners say it's the right rear wheel that gets close: one owner's FSD touched the curb three times, and two who took delivery
-that week said it came very close on right turns ([4](https://www.reddit.com/r/ModelYL/comments/1y2biti/)). Commenters said
+that week said it came very close on right turns ([4](https://www.reddit.com/r/ModelYL/comments/1y2biti/)). Another
+owner's FSD curbed the right rear wheel in the car's first week, and a commenter's Model Y L had already rubbed both
+right-side wheels ([5](https://www.reddit.com/r/ModelYL/comments/1y7ido6/)). Commenters said
 Tesla won't cover Summon damage either. A week-old Model Y scraped its bumper on the garage door track the first time its
-owner used Summon's Come to Me, and the cameras didn't record it ([5](https://www.reddit.com/r/ModelY/comments/1y5oxs9/)).
+owner used Summon's Come to Me, and the cameras didn't record it ([6](https://www.reddit.com/r/ModelY/comments/1y5oxs9/)).
 * __FSD speed on the Model Y L__ Many Model Y L owners report FSD driving 8 to 10 mph under the limit in Standard and Hurry,
 mostly on city streets, and needing a press of the accelerator to get going; owners who also have a regular Model Y don't see
 it there. Service told one owner it's a known Model Y L issue that needs a software update ([1](https://www.reddit.com/r/ModelYL/comments/1y0dp2n/)).
